@@ -4,6 +4,16 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.4.21](https://github.com/bauer-group/IP-n8n-MCPServer/compare/v0.4.20...v0.4.21) (2026-11-29)
+
+### 🐛 Bug Fixes
+
+* **deps:** bump hono from 4.13.19 to 4.13.22 in /app/bg-n8n-mcp ([#34](https://github.com/bauer-group/IP-n8n-MCPServer/issues/34)) ([4cee468](https://github.com/bauer-group/IP-n8n-MCPServer/commit/4cee468171be582ab706a95cd63c83b977cfd1cd))
+
+### 🔧 Maintenance
+
+* **deps-dev:** bump the dev-tooling group ([#33](https://github.com/bauer-group/IP-n8n-MCPServer/issues/33)) ([4afcabe](https://github.com/bauer-group/IP-n8n-MCPServer/commit/4afcabe742e91f9409ed6385c216818b32162a51))
+
 ## [0.4.20](https://github.com/bauer-group/IP-n8n-MCPServer/compare/v0.4.19...v0.4.20) (2026-11-23)
 
 ### 🐛 Bug Fixes
