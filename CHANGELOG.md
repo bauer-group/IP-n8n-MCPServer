@@ -4,6 +4,12 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.4.22](https://github.com/bauer-group/IP-n8n-MCPServer/compare/v0.4.21...v0.4.22) (2026-11-29)
+
+### 🐛 Bug Fixes
+
+* **deps:** bump redis from 6.3.1 to 6.4.0 in /app/bg-n8n-mcp ([#35](https://github.com/bauer-group/IP-n8n-MCPServer/issues/35)) ([59c3d0e](https://github.com/bauer-group/IP-n8n-MCPServer/commit/59c3d0e44e82d33bb24114f5bae4d163a3722715))
+
 ## [0.4.21](https://github.com/bauer-group/IP-n8n-MCPServer/compare/v0.4.20...v0.4.21) (2026-11-29)
 
 ### 🐛 Bug Fixes
