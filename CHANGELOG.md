@@ -4,6 +4,16 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.4.25](https://github.com/bauer-group/IP-n8n-MCPServer/compare/v0.4.24...v0.4.25) (2026-12-06)
+
+### 🐛 Bug Fixes
+
+* **deps:** bump hono from 4.13.22 to 4.13.23 in /app/bg-n8n-mcp ([#38](https://github.com/bauer-group/IP-n8n-MCPServer/issues/38)) ([42e818b](https://github.com/bauer-group/IP-n8n-MCPServer/commit/42e818b927b4f988a436b853537fdd8458284865))
+
+### 🔧 Maintenance
+
+* **deps-dev:** bump @biomejs/biome ([#37](https://github.com/bauer-group/IP-n8n-MCPServer/issues/37)) ([a7003e4](https://github.com/bauer-group/IP-n8n-MCPServer/commit/a7003e4c54bc64dc4a49894a242333e218a6374f))
+
 ## [0.4.24](https://github.com/bauer-group/IP-n8n-MCPServer/compare/v0.4.23...v0.4.24) (2026-12-05)
 
 ### 🔧 Maintenance
