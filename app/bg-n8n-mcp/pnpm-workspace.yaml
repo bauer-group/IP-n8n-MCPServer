@@ -31,3 +31,10 @@ allowBuilds: {}
 # window on npm account compromises, and nothing here is urgent enough to need
 # a package the same hour it ships.
 minimumReleaseAge: 1440
+
+# ── Security overrides ───────────────────────────────────────────────────────
+# vite is not a declared dependency: pnpm auto-installs it as a peer of vitest
+# and never re-resolves it, so neither Dependabot nor `pnpm update` can move it
+# off a vulnerable release. Dev/test only — vite is not in the runtime image.
+overrides:
+  vite@8: ^8.4.1
