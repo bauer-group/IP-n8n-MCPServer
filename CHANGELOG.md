@@ -4,6 +4,13 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.4.26](https://github.com/bauer-group/IP-n8n-MCPServer/compare/v0.4.25...v0.4.26) (2026-12-10)
+
+### 🔧 Maintenance
+
+* **deps:** update base image node-alpine [skip ci] ([e2cf10d](https://github.com/bauer-group/IP-n8n-MCPServer/commit/e2cf10d704724d2f27f5b253cd9b7504caed91ab))
+* **deps:** updated vite to 8.4.1 via pnpm override ([249e3e6](https://github.com/bauer-group/IP-n8n-MCPServer/commit/249e3e63f58bf95d429430359a88dd824553cfe1))
+
 ## [0.4.25](https://github.com/bauer-group/IP-n8n-MCPServer/compare/v0.4.24...v0.4.25) (2026-12-06)
 
 ### 🐛 Bug Fixes
